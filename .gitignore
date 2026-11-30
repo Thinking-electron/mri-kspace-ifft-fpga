@@ -1,0 +1,39 @@
+# ---- Vivado 생성물 (scripts/build.tcl로 재생성) ----
+build/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.srcs/
+*.xpr
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+webtalk*
+vivado_pid*
+
+# ---- IP: .xci만 추적 ----
+ip/**/*
+!ip/*/
+!ip/**/*.xci
+
+# ---- 비트스트림은 GitHub Release에 첨부 ----
+*.bit
+*.bin
+*.ltx
+
+# ---- 데이터: 원본 raw k-space와 거기서 만든 COE는 재배포 금지일 수 있음 ----
+*.h5
+data/*.coe
+!data/phantom_*.coe
+
+# ---- Python ----
+__pycache__/
+.venv/
+*.pyc
